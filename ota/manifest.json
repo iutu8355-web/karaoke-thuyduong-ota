@@ -1,17 +1,17 @@
 {
   "ok": true,
   "manifest": {
-    "updated_at": "2026-12-27T11:29:22.719Z",
+    "updated_at": "2026-12-27T11:42:57.989Z",
     "web_bundle": {
       "hash": "cbc042c17a10118d8f80e4005e45ba55b4118efbef842d065c14a17065159385",
       "file_count": 11,
       "url": "https://raw.githubusercontent.com/iutu8355-web/karaoke-thuyduong-ota/main/ota/web-bundle.json"
     },
     "android_box": {
-      "version_name": "1.9.0",
-      "version_code": 10,
-      "sha256": "db9133ca9020c2e11d352c95a289f0692ee2f0a21492bbe901805889a5bfb7c1",
-      "size": 6283367,
+      "version_name": "1.9.2",
+      "version_code": 12,
+      "sha256": "9e467d8fc312c827b382adac2681f77948ae8b018ee9d61c3cfec512c1fa9fab",
+      "size": 6285546,
       "url": "https://raw.githubusercontent.com/iutu8355-web/karaoke-thuyduong-ota/main/ota/ThuyDuongKaraoke-AndroidBox-API19.apk"
     },
     "tablet": {
