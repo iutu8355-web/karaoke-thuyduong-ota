@@ -1,9 +1,9 @@
 {
   "ok": true,
   "manifest": {
-    "updated_at": "2026-12-28T08:59:59.461Z",
+    "updated_at": "2026-12-28T09:36:47.084Z",
     "web_bundle": {
-      "hash": "9329d6f48ad70efea0cfad1362b879f13c1284c7e64d0220f2bc7b344b4f1a88",
+      "hash": "fa37c2fc6e830911b05e35dd829cc5d97be680a5d8d2637a7fdab229a5a6ddb0",
       "file_count": 11,
       "url": "https://raw.githubusercontent.com/iutu8355-web/karaoke-thuyduong-ota/main/ota/web-bundle.json"
     },
@@ -185,17 +185,17 @@
       ]
     },
     "android_box": {
-      "version_name": "2.2.3",
-      "version_code": 32,
-      "sha256": "b2fe20fdc3abd8578a971f49332e3059f30ef62b1ccd44ee660c28d70dba32fb",
-      "size": 9918263,
+      "version_name": "2.2.5",
+      "version_code": 34,
+      "sha256": "725cffd336ea7a04a234f4b11a28d0258d93bab762cebd767ee9c9876a7e2dc3",
+      "size": 9924884,
       "url": "https://raw.githubusercontent.com/iutu8355-web/karaoke-thuyduong-ota/main/ota/ThuyDuongKaraoke-AndroidBox-API19.apk"
     },
     "tablet": {
-      "version_name": "1.9.7",
-      "version_code": 17,
-      "sha256": "dacc6571e29fbee7f14d6152c9ff0ef126765c16cc86ce6da2c20fdf8b321d41",
-      "size": 184733,
+      "version_name": "1.9.8",
+      "version_code": 18,
+      "sha256": "2d07cb7666aba9feea0ae93ddb535f9fda6af3e79b13928fc62279852367fd61",
+      "size": 186047,
       "url": "https://raw.githubusercontent.com/iutu8355-web/karaoke-thuyduong-ota/main/ota/ThuyDuongKaraoke-Tablet.apk"
     }
   }
