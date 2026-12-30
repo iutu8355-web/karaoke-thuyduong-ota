@@ -1,14 +1,14 @@
 {
   "ok": true,
   "manifest": {
-    "updated_at": "2026-12-30T03:56:45.517Z",
+    "updated_at": "2026-12-30T04:16:58.309Z",
     "web_bundle": {
-      "hash": "2a39789bde630085c97bc2c1693af2b7f0784f9ffa009924616ebf3e52932158",
+      "hash": "684fbb551622a728035f72cc94039d0a283de0cc4bf0b31b2b0e5b406fa2dce7",
       "file_count": 11,
-      "url": "https://raw.githubusercontent.com/iutu8355-web/karaoke-thuyduong-ota/main/ota/web-bundle.json"
+      "url": "https://iutu8355-web.github.io/karaoke-thuyduong-ota/ota/web-bundle.json"
     },
     "wallpaper_pack": {
-      "hash": "f47d75eb7f880058f664cd43fcc24ef17fc4f9e39897ee530c93aa7304488fc7",
+      "hash": "10117694202bd2c2dd1a0c3a7315eb794be28c1e212e684a49a30188c538b8ba",
       "normal_count": 17,
       "tet_count": 11,
       "normal": [
@@ -16,103 +16,103 @@
           "name": "karaoke_01.jpg",
           "sha256": "7830efaa620343addebf438c0a743e37aea94eeca7f6a2765077ab7b490dc63c",
           "size": 56237,
-          "url": "https://raw.githubusercontent.com/iutu8355-web/karaoke-thuyduong-ota/main/ota/wallpapers/normal/karaoke_01.jpg"
+          "url": "https://iutu8355-web.github.io/karaoke-thuyduong-ota/ota/wallpapers/normal/karaoke_01.jpg"
         },
         {
           "name": "karaoke_02.jpg",
           "sha256": "ca5a5b06d127211e5f75be8688f3c73b95b0296dcd6547f1077bf1c20a1890eb",
           "size": 149262,
-          "url": "https://raw.githubusercontent.com/iutu8355-web/karaoke-thuyduong-ota/main/ota/wallpapers/normal/karaoke_02.jpg"
+          "url": "https://iutu8355-web.github.io/karaoke-thuyduong-ota/ota/wallpapers/normal/karaoke_02.jpg"
         },
         {
           "name": "karaoke_03.jpg",
           "sha256": "f877ffe453d4d6d8ebbc7905b4c2caadb59a0874ad6e25c6b47474d63273bb62",
           "size": 99421,
-          "url": "https://raw.githubusercontent.com/iutu8355-web/karaoke-thuyduong-ota/main/ota/wallpapers/normal/karaoke_03.jpg"
+          "url": "https://iutu8355-web.github.io/karaoke-thuyduong-ota/ota/wallpapers/normal/karaoke_03.jpg"
         },
         {
           "name": "karaoke_05.jpg",
           "sha256": "5579041f9fabd95419c3b568444f0dbe4ddb4f5d20304bc597cda79baf8cfc90",
           "size": 146804,
-          "url": "https://raw.githubusercontent.com/iutu8355-web/karaoke-thuyduong-ota/main/ota/wallpapers/normal/karaoke_05.jpg"
+          "url": "https://iutu8355-web.github.io/karaoke-thuyduong-ota/ota/wallpapers/normal/karaoke_05.jpg"
         },
         {
           "name": "karaoke_06.jpg",
           "sha256": "0f43d836cc59ea8804ee03d581cfb45ba7119e6c0fc5f2500842d663aa153784",
           "size": 86820,
-          "url": "https://raw.githubusercontent.com/iutu8355-web/karaoke-thuyduong-ota/main/ota/wallpapers/normal/karaoke_06.jpg"
+          "url": "https://iutu8355-web.github.io/karaoke-thuyduong-ota/ota/wallpapers/normal/karaoke_06.jpg"
         },
         {
           "name": "karaoke_07.jpg",
           "sha256": "37d219b74379387bda9f8e075e1e99fb3d4aaabbf676b55ca395ae711f7ffd60",
           "size": 62307,
-          "url": "https://raw.githubusercontent.com/iutu8355-web/karaoke-thuyduong-ota/main/ota/wallpapers/normal/karaoke_07.jpg"
+          "url": "https://iutu8355-web.github.io/karaoke-thuyduong-ota/ota/wallpapers/normal/karaoke_07.jpg"
         },
         {
           "name": "karaoke_08.jpg",
           "sha256": "76da57c9c589f96712a2d9fb7dac770125890e127820db7f980e88addace65c2",
           "size": 68172,
-          "url": "https://raw.githubusercontent.com/iutu8355-web/karaoke-thuyduong-ota/main/ota/wallpapers/normal/karaoke_08.jpg"
+          "url": "https://iutu8355-web.github.io/karaoke-thuyduong-ota/ota/wallpapers/normal/karaoke_08.jpg"
         },
         {
           "name": "karaoke_09.jpg",
           "sha256": "d58749d2949c6807fbb7eda4eb1ed2752b61683a1eef89af1e2a8edfac1237d4",
           "size": 145128,
-          "url": "https://raw.githubusercontent.com/iutu8355-web/karaoke-thuyduong-ota/main/ota/wallpapers/normal/karaoke_09.jpg"
+          "url": "https://iutu8355-web.github.io/karaoke-thuyduong-ota/ota/wallpapers/normal/karaoke_09.jpg"
         },
         {
           "name": "karaoke_11.jpg",
           "sha256": "1a8207f9d929f29536da036be21e770d9577ac9fc6cf04396c88f708f1c3212e",
           "size": 128589,
-          "url": "https://raw.githubusercontent.com/iutu8355-web/karaoke-thuyduong-ota/main/ota/wallpapers/normal/karaoke_11.jpg"
+          "url": "https://iutu8355-web.github.io/karaoke-thuyduong-ota/ota/wallpapers/normal/karaoke_11.jpg"
         },
         {
           "name": "karaoke_12.jpg",
           "sha256": "a72ac5263d484530ca91949c3843a48b4799293319f10cdb4b600134b44da0a9",
           "size": 100062,
-          "url": "https://raw.githubusercontent.com/iutu8355-web/karaoke-thuyduong-ota/main/ota/wallpapers/normal/karaoke_12.jpg"
+          "url": "https://iutu8355-web.github.io/karaoke-thuyduong-ota/ota/wallpapers/normal/karaoke_12.jpg"
         },
         {
           "name": "karaoke_13.jpg",
           "sha256": "897c9a3a6e82e0209bc204e43b0371a43a0b7496cd47a9c4d2ec67df68aa86c1",
           "size": 76000,
-          "url": "https://raw.githubusercontent.com/iutu8355-web/karaoke-thuyduong-ota/main/ota/wallpapers/normal/karaoke_13.jpg"
+          "url": "https://iutu8355-web.github.io/karaoke-thuyduong-ota/ota/wallpapers/normal/karaoke_13.jpg"
         },
         {
           "name": "karaoke_14.jpg",
           "sha256": "8fb6db086ec989a936723c361795db3c2e191b1165215dd730ff0e44d27ea00c",
           "size": 95448,
-          "url": "https://raw.githubusercontent.com/iutu8355-web/karaoke-thuyduong-ota/main/ota/wallpapers/normal/karaoke_14.jpg"
+          "url": "https://iutu8355-web.github.io/karaoke-thuyduong-ota/ota/wallpapers/normal/karaoke_14.jpg"
         },
         {
           "name": "karaoke_15.jpg",
           "sha256": "1746c5fd99793cc331e6dc771aa89bbe30ca98f4c2c4b7e709eaedf4a339be20",
           "size": 96224,
-          "url": "https://raw.githubusercontent.com/iutu8355-web/karaoke-thuyduong-ota/main/ota/wallpapers/normal/karaoke_15.jpg"
+          "url": "https://iutu8355-web.github.io/karaoke-thuyduong-ota/ota/wallpapers/normal/karaoke_15.jpg"
         },
         {
           "name": "karaoke_16.jpg",
           "sha256": "7380cb9d7c889931a383a648c37661bc8f6c8b3be5ef4c268b2135bc95dc02d8",
           "size": 64569,
-          "url": "https://raw.githubusercontent.com/iutu8355-web/karaoke-thuyduong-ota/main/ota/wallpapers/normal/karaoke_16.jpg"
+          "url": "https://iutu8355-web.github.io/karaoke-thuyduong-ota/ota/wallpapers/normal/karaoke_16.jpg"
         },
         {
           "name": "karaoke_17.jpg",
           "sha256": "781d31f42af3b3160da9aa1231b86e31eec789d82c5c3a6466540379236f409c",
           "size": 150274,
-          "url": "https://raw.githubusercontent.com/iutu8355-web/karaoke-thuyduong-ota/main/ota/wallpapers/normal/karaoke_17.jpg"
+          "url": "https://iutu8355-web.github.io/karaoke-thuyduong-ota/ota/wallpapers/normal/karaoke_17.jpg"
         },
         {
           "name": "karaoke_18.jpg",
           "sha256": "ccf47c0d32b12019c53b07c35e41ecd948dd652804d075e14f58a3339a9817f2",
           "size": 146470,
-          "url": "https://raw.githubusercontent.com/iutu8355-web/karaoke-thuyduong-ota/main/ota/wallpapers/normal/karaoke_18.jpg"
+          "url": "https://iutu8355-web.github.io/karaoke-thuyduong-ota/ota/wallpapers/normal/karaoke_18.jpg"
         },
         {
           "name": "karaoke_21.jpg",
           "sha256": "b95ebc2b6037cc971fdb2b3cfabd7e5ad92c0a82cbb3af3937ab49c22225fb3d",
           "size": 83403,
-          "url": "https://raw.githubusercontent.com/iutu8355-web/karaoke-thuyduong-ota/main/ota/wallpapers/normal/karaoke_21.jpg"
+          "url": "https://iutu8355-web.github.io/karaoke-thuyduong-ota/ota/wallpapers/normal/karaoke_21.jpg"
         }
       ],
       "tet": [
@@ -120,83 +120,83 @@
           "name": "tet_01.jpg",
           "sha256": "3dc3a7b5b3fd01f8ecd55931d68a979a616446b979834d9846fcda0a58b2d41b",
           "size": 109439,
-          "url": "https://raw.githubusercontent.com/iutu8355-web/karaoke-thuyduong-ota/main/ota/wallpapers/tet/tet_01.jpg"
+          "url": "https://iutu8355-web.github.io/karaoke-thuyduong-ota/ota/wallpapers/tet/tet_01.jpg"
         },
         {
           "name": "tet_02.jpg",
           "sha256": "4981243b484fecafe805c6c313ca8cce73b3cb89dd1ad94d9dd580c0d21c6fc8",
           "size": 140573,
-          "url": "https://raw.githubusercontent.com/iutu8355-web/karaoke-thuyduong-ota/main/ota/wallpapers/tet/tet_02.jpg"
+          "url": "https://iutu8355-web.github.io/karaoke-thuyduong-ota/ota/wallpapers/tet/tet_02.jpg"
         },
         {
           "name": "tet_03.jpg",
           "sha256": "8aa1791d059fc81fec41c8f3f7fcc04b1dfe0bc6e17a6801cd1f6a84ba374146",
           "size": 269425,
-          "url": "https://raw.githubusercontent.com/iutu8355-web/karaoke-thuyduong-ota/main/ota/wallpapers/tet/tet_03.jpg"
+          "url": "https://iutu8355-web.github.io/karaoke-thuyduong-ota/ota/wallpapers/tet/tet_03.jpg"
         },
         {
           "name": "tet_04.jpg",
           "sha256": "5e1f58c2e84d1eff4a517a2af34430e55c7dcb6e46083fc0ef4f7b47db99fc39",
           "size": 81755,
-          "url": "https://raw.githubusercontent.com/iutu8355-web/karaoke-thuyduong-ota/main/ota/wallpapers/tet/tet_04.jpg"
+          "url": "https://iutu8355-web.github.io/karaoke-thuyduong-ota/ota/wallpapers/tet/tet_04.jpg"
         },
         {
           "name": "tet_05.jpg",
           "sha256": "924aac2fc1a16151a60a756f68172641513e8a6afb80139227de8c92dbef0103",
           "size": 114838,
-          "url": "https://raw.githubusercontent.com/iutu8355-web/karaoke-thuyduong-ota/main/ota/wallpapers/tet/tet_05.jpg"
+          "url": "https://iutu8355-web.github.io/karaoke-thuyduong-ota/ota/wallpapers/tet/tet_05.jpg"
         },
         {
           "name": "tet_06.jpg",
           "sha256": "08d331d07c1c9f666f0a385d82fb8cd0609b1b32d93ae765c01e186acc449e5e",
           "size": 230856,
-          "url": "https://raw.githubusercontent.com/iutu8355-web/karaoke-thuyduong-ota/main/ota/wallpapers/tet/tet_06.jpg"
+          "url": "https://iutu8355-web.github.io/karaoke-thuyduong-ota/ota/wallpapers/tet/tet_06.jpg"
         },
         {
           "name": "tet_07.jpg",
           "sha256": "a28a341ac83194f0de612a748438a8564f968f09ba433c0bf90c51d80e9de413",
           "size": 180249,
-          "url": "https://raw.githubusercontent.com/iutu8355-web/karaoke-thuyduong-ota/main/ota/wallpapers/tet/tet_07.jpg"
+          "url": "https://iutu8355-web.github.io/karaoke-thuyduong-ota/ota/wallpapers/tet/tet_07.jpg"
         },
         {
           "name": "tet_08.jpg",
           "sha256": "237c02f0aff7b6ebe3b453cd6cc34a03384192004793e5027919ebc498d0d5eb",
           "size": 130476,
-          "url": "https://raw.githubusercontent.com/iutu8355-web/karaoke-thuyduong-ota/main/ota/wallpapers/tet/tet_08.jpg"
+          "url": "https://iutu8355-web.github.io/karaoke-thuyduong-ota/ota/wallpapers/tet/tet_08.jpg"
         },
         {
           "name": "tet_09.jpg",
           "sha256": "183df3944602784c856767f1176844d98d65b9c183590085d6a99695c28582e9",
           "size": 126737,
-          "url": "https://raw.githubusercontent.com/iutu8355-web/karaoke-thuyduong-ota/main/ota/wallpapers/tet/tet_09.jpg"
+          "url": "https://iutu8355-web.github.io/karaoke-thuyduong-ota/ota/wallpapers/tet/tet_09.jpg"
         },
         {
           "name": "tet_10.jpg",
           "sha256": "4189cc369fb8bdc3f16df9650de85696a5c0e764ee56e26b3fa646a2447341ac",
           "size": 276830,
-          "url": "https://raw.githubusercontent.com/iutu8355-web/karaoke-thuyduong-ota/main/ota/wallpapers/tet/tet_10.jpg"
+          "url": "https://iutu8355-web.github.io/karaoke-thuyduong-ota/ota/wallpapers/tet/tet_10.jpg"
         },
         {
           "name": "tet_11.jpg",
           "sha256": "d42c9b67cfd20bc9633b8dac19c4a04cae85c00cbdb67a959b9ba067bba22eac",
           "size": 185712,
-          "url": "https://raw.githubusercontent.com/iutu8355-web/karaoke-thuyduong-ota/main/ota/wallpapers/tet/tet_11.jpg"
+          "url": "https://iutu8355-web.github.io/karaoke-thuyduong-ota/ota/wallpapers/tet/tet_11.jpg"
         }
       ]
     },
     "android_box": {
-      "version_name": "2.3.6",
-      "version_code": 46,
-      "sha256": "3c6e3e614127e7a3bb8ca71a8451df057e65a53fecfa3502a691b636ae7bea86",
-      "size": 10655534,
-      "url": "https://raw.githubusercontent.com/iutu8355-web/karaoke-thuyduong-ota/main/ota/Q-Kara-Pro-AndroidBox-API19.apk"
+      "version_name": "2.3.7",
+      "version_code": 47,
+      "sha256": "67daefdd3a76a634b5b5d9e15a422d8df7857a7e70f4301dfc04afa3ada780ad",
+      "size": 10655729,
+      "url": "https://iutu8355-web.github.io/karaoke-thuyduong-ota/ota/Q-Kara-Pro-AndroidBox-API19.apk"
     },
     "tablet": {
-      "version_name": "2.0.5",
-      "version_code": 26,
-      "sha256": "76caab674dd33df9ffc783d4df3230694000580a87c446c29ca6979e26beddae",
-      "size": 533244,
-      "url": "https://raw.githubusercontent.com/iutu8355-web/karaoke-thuyduong-ota/main/ota/Q-Kara-Pro-Tablet.apk"
+      "version_name": "2.0.6",
+      "version_code": 27,
+      "sha256": "41316afde5b4d5dcbd5f186a98ef7bd23629100525ab460eb858ef1bf2077606",
+      "size": 533432,
+      "url": "https://iutu8355-web.github.io/karaoke-thuyduong-ota/ota/Q-Kara-Pro-Tablet.apk"
     }
   }
 }
