@@ -1,9 +1,9 @@
 {
   "ok": true,
   "manifest": {
-    "updated_at": "2026-12-30T03:43:02.307Z",
+    "updated_at": "2026-12-30T03:56:45.517Z",
     "web_bundle": {
-      "hash": "ad792230686c3f22ecd861aadd6c1a3f369e863d15790d961a3f6c94ad99d998",
+      "hash": "2a39789bde630085c97bc2c1693af2b7f0784f9ffa009924616ebf3e52932158",
       "file_count": 11,
       "url": "https://raw.githubusercontent.com/iutu8355-web/karaoke-thuyduong-ota/main/ota/web-bundle.json"
     },
@@ -185,17 +185,17 @@
       ]
     },
     "android_box": {
-      "version_name": "2.3.5",
-      "version_code": 45,
-      "sha256": "c57e10415ff858b2811147a6c9e587bc1b12c62ab67800251fdf91ecf36c94b7",
-      "size": 10693598,
+      "version_name": "2.3.6",
+      "version_code": 46,
+      "sha256": "3c6e3e614127e7a3bb8ca71a8451df057e65a53fecfa3502a691b636ae7bea86",
+      "size": 10655534,
       "url": "https://raw.githubusercontent.com/iutu8355-web/karaoke-thuyduong-ota/main/ota/Q-Kara-Pro-AndroidBox-API19.apk"
     },
     "tablet": {
       "version_name": "2.0.5",
       "version_code": 26,
-      "sha256": "876443837caf2f4cbb2d64965170790c041c731284135dcdd6b16b88ecbe5ee6",
-      "size": 551957,
+      "sha256": "76caab674dd33df9ffc783d4df3230694000580a87c446c29ca6979e26beddae",
+      "size": 533244,
       "url": "https://raw.githubusercontent.com/iutu8355-web/karaoke-thuyduong-ota/main/ota/Q-Kara-Pro-Tablet.apk"
     }
   }
